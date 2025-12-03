@@ -1,0 +1,67 @@
+@charset "UTF-8";
+
+@font-face {
+    font-family: 'origem';
+    src: url('projeto/fontes/idroid.otf') format('opentype');
+    font-weight: bold ;
+    font-style:normal;
+}
+
+body{
+    background-color: #c5ebd6;
+    margin: 0px;
+
+}
+header{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(39, 159, 39);
+    text-align: center;
+    color: white;
+    margin: 10px  rgb(39, 159, 39);
+    padding: 10px;
+}
+.resso{
+    max-width:100%;
+  height: auto;
+ 
+
+}
+
+
+
+main{
+    background-color:white ;
+    margin: -20px 100px;
+}
+h1{
+    font-family: 'origem';
+}
+
+h2{
+    font-family: 'origem';
+    background-color: rgba(142, 205, 142, 0.492);
+    color: rgb(0, 78, 0);
+}
+
+.tema{
+    font-size: 40px;
+}
+.dest{
+    color: green;
+}
+
+
+
+
+nav{
+    color: white;
+    text-align: left;
+}
+
+footer{
+    text-align: center;
+    color: white;
+    background-color: green;
+    margin-top: 40px;
+    padding-bottom: 1px;
+}
